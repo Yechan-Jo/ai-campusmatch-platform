@@ -1,0 +1,27 @@
+.check-item { display:flex; align-items:center; gap:12px; min-height:79px; padding:13px 15px }
+.check-item small { display:block }
+.check-item.optional { border-top:1px solid var(--line) }
+.check-item .step-end { color:var(--muted); font-size:11px }
+.check-item:focus-visible { outline-offset:-3px }
+.photo-upload { position:relative; cursor:pointer }
+.photo-upload:focus-within { outline:2px solid var(--pink-dark); outline-offset:3px }
+.photo-upload input,.choice input { position:absolute; opacity:0; width:1px; height:1px; padding:0; margin:0 }
+.registered-photo { display:flex; align-items:center; gap:14px; padding:12px; border:1px solid var(--line); border-radius:16px; margin:12px 0 }
+.registered-photo img,.profile-analysis img { width:84px; height:100px; object-fit:cover; border-radius:12px }
+.analysis-card { margin:12px 0 }
+.analysis-card .photo-crop img { transform:none; object-position:center }
+.analysis-consent { min-height:44px }
+.pref-section { position:relative; min-width:0; border:0; border-bottom:1px solid var(--line); padding:0 0 12px; margin:20px 0 }
+.pref-section legend { font-size:17px; font-weight:650; margin:0 0 12px; padding:0 }
+.multi-label { position:absolute; top:-35px; right:0; color:var(--subtle); font-size:11px }
+.choice { position:relative; cursor:pointer }
+.choice input:checked + .chip { color:var(--pink-dark); border-color:var(--pink); background:var(--pink-bg); font-weight:700 }
+.choice input:checked + .chip::before { content:'✓' }
+.choice input:focus-visible + .chip { outline:2px solid var(--pink-dark); outline-offset:2px }
+.importance { display:flex; justify-content:flex-end; align-items:center; gap:8px; margin-top:8px; color:var(--muted); font-weight:500; font-size:11px }
+.importance select { border:1px solid var(--line); background:white; padding:5px 8px; min-height:32px; border-radius:9px }
+.dual-range input { margin:0 }
+.dual-range input:focus-visible { outline-offset:4px }
+.profile-analysis { display:flex; align-items:center; gap:14px; margin-bottom:12px }
+.my-section .chips { margin-bottom:9px }
+.my-section > p { color:var(--muted); font-size:13px; margin-bottom:9px }
